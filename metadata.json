@@ -1,0 +1,6 @@
+{
+  "name": "RealityCheck AI",
+  "description": "A practical AI decision copilot for Indian students and early professionals to make realistic, metrics-driven career and life choices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
